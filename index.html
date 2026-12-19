@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ayush Bairwa — ML Engineer & Builder</title>
+  <meta name="description" content="Portfolio of Ayush Bairwa, Electrical Engineering at IIT Roorkee. Machine learning, NLP, agentic AI and systems with real-world impact." />
+  <meta name="theme-color" content="#07070c" />
+  <meta property="og:title" content="Ayush Bairwa — ML Engineer & Builder" />
+  <meta property="og:description" content="IIT Roorkee · ML · NLP · Agentic AI · Multilingual systems for social impact" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2307070c'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='%23c8ff3d' font-family='monospace' font-weight='700'>A</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div class="grain"></div>
+  <div class="progress"><span id="progress"></span></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo" data-magnetic>ab<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="chip-btn" id="vibeBtn" title="Change vibe" data-magnetic>◐ <span>vibe</span></button>
+      <button class="chip-btn" id="paletteBtn" title="Command palette" data-magnetic><kbd>Ctrl</kbd><kbd>K</kbd></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <p class="eyebrow reveal"><span class="pulse"></span> Open to internships &amp; full-time roles · 2027 graduate</p>
+        <h1 class="hero-title reveal">
+          <span class="line">Hi, I'm</span>
+          <span class="line big" id="heroName" data-text="Ayush Bairwa">Ayush Bairwa</span>
+        </h1>
+        <p class="hero-role reveal"><span id="typed"></span><span class="caret">|</span></p>
+        <p class="hero-sub reveal">
+          Electrical Engineering @ <b>IIT Roorkee</b>. I build machine learning and agentic AI systems —
+          from a CRNN that reads distorted text at <b>0.0008 CER</b> to a Hindi-Marathi chatbot that helps people reach government welfare schemes.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn primary" data-magnetic><span>Explore my work</span><i>→</i></a>
+          <a href="#contact" class="btn ghost" data-magnetic><span>Let's talk</span></a>
+          <a href="resume.pdf" class="btn ghost" id="resumeBtn" data-magnetic target="_blank" rel="noopener"><span>Résumé ↗</span></a>
+        </div>
+        <p class="hint reveal">psst — press <kbd>`</kbd> to open the terminal, or <kbd>Ctrl</kbd>+<kbd>K</kbd> for the command palette</p>
+      </div>
+
+      <div class="hero-card reveal tilt" data-tilt>
+        <div class="photo-wrap">
+          <div class="photo-ring"></div>
+          <img src="assets/photo.jpg" alt="Ayush Bairwa" id="photo" onerror="this.remove()" />
+          <div class="monogram">AB</div>
+        </div>
+        <div class="card-meta">
+          <div><small>BASE</small><b>Roorkee, India</b></div>
+          <div><small>FOCUS</small><b>ML · NLP · Agents</b></div>
+          <div><small>STATUS</small><b class="live"><i></i> Building</b></div>
+        </div>
+      </div>
+
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>PYTORCH</span><span>LANGGRAPH</span><span>RAG</span><span>NLP</span><span>FRAUD DETECTION</span><span>CRNN + CTC</span><span>PINNs</span><span>GNNs</span><span>STREAMLIT</span><span>LANGCHAIN</span><span>PYTHON</span><span>C++</span>
+        <span>PYTORCH</span><span>LANGGRAPH</span><span>RAG</span><span>NLP</span><span>FRAUD DETECTION</span><span>CRNN + CTC</span><span>PINNs</span><span>GNNs</span><span>STREAMLIT</span><span>LANGCHAIN</span><span>PYTHON</span><span>C++</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="idx">01</span>
+        <h2>About <em>me</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a final-year Electrical Engineering student at <b>IIT Roorkee</b> who fell for machine learning because it sits where mathematics, signals and software collide.</p>
+          <p>I like taking a system all the way — data pipelines, model design, evaluation, and a clean interface on top. My work ranges from <b>physics-informed neural networks</b> for power systems to <b>multilingual RAG chatbots</b> built for NSS to improve welfare-scheme awareness.</p>
+          <p>Off the code, I serve as <b>Placement Coordinator</b> at the Placement &amp; Internship Cell — managing recruiter relations, schedules and offer rollouts for one of India's top campuses.</p>
+        </div>
+        <div class="stats reveal">
+          <div class="stat tilt" data-tilt><b data-count="4">0</b><span>Major ML projects</span></div>
+          <div class="stat tilt" data-tilt><b data-count="2">0</b><span>Languages spoken<br/>(Hindi, English)</span></div>
+          <div class="stat tilt" data-tilt><b data-count="2027">0</b><span>B.Tech graduation</span></div>
+          <div class="stat tilt" data-tilt><b data-count="3">0</b><span>Months of industry DS experience</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <span class="idx">02</span>
+        <h2>Experience &amp; <em>leadership</em></h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-line"></div>
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt" data-tilt>
+            <span class="date">May 2026 — Jul 2026</span>
+            <h3>Data Science Intern</h3>
+            <h4>Codec Technologies</h4>
+            <ul>
+              <li>Built a <b>fraud detection system</b> by benchmarking ML classifiers on Precision, Recall, F1-score and ROC-AUC.</li>
+              <li>Engineered predictive features; improved performance via feature selection and hyperparameter optimisation.</li>
+              <li>Delivered end-to-end ML pipelines: preprocessing → feature engineering → modelling → evaluation.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt" data-tilt>
+            <span class="date">May 2025 — Present</span>
+            <h3>Placement Coordinator</h3>
+            <h4>Placement &amp; Internship Cell, IIT Roorkee</h4>
+            <ul>
+              <li>Led end-to-end placement operations, coordinating recruitment activity and execution.</li>
+              <li>Managed recruiter relations, pre-placement talks, hiring schedules, interviews and offer rollouts.</li>
+              <li>Guided associate coordinators and streamlined interview logistics with the Prof. In-Charge and managers.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-card tilt" data-tilt>
+            <span class="date">Expected 2027</span>
+            <h3>B.Tech, Electrical Engineering</h3>
+            <h4>Indian Institute of Technology, Roorkee</h4>
+            <ul>
+              <li>Coursework and research at the intersection of power systems, signal processing and machine learning.</li>
+              <li>Certifications: HackerRank Python (Basic) · HackerRank Problem Solving (Intermediate).</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <span class="idx">03</span>
+        <h2>Selected <em>projects</em></h2>
+      </div>
+      <div class="filters reveal" id="filters"></div>
+      <div class="projects" id="projectGrid"></div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head reveal">
+        <span class="idx">04</span>
+        <h2>Toolbox <em>&amp; stack</em></h2>
+      </div>
+      <p class="skills-hint reveal">Hover the cloud — it follows your cursor. Click a skill to see where I've used it.</p>
+      <div class="skills-wrap">
+        <div class="cloud reveal" id="cloud"></div>
+        <div class="skill-detail reveal" id="skillDetail">
+          <small>SELECTED</small>
+          <h3 id="skillName">Python</h3>
+          <p id="skillText">My primary language for ML, data pipelines and agentic systems.</p>
+          <div class="bar"><span id="skillBar" style="width:95%"></span></div>
+        </div>
+      </div>
+      <div class="interest-row reveal">
+        <span>Data Science</span><span>Machine Learning</span><span>Natural Language Processing</span><span>Generative AI</span><span>Agentic AI</span>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="section-head reveal">
+        <span class="idx">05</span>
+        <h2>Let's build <em>something</em></h2>
+      </div>
+      <div class="contact-card reveal">
+        <p class="contact-big">Got a role, a research idea, or a problem worth solving?</p>
+        <a class="mail" id="mailLink" href="mailto:ayushbairwa770@gmail.com" data-magnetic>ayushbairwa770@gmail.com</a>
+        <div class="contact-row">
+          <button class="btn ghost" id="copyMail" data-magnetic><span>Copy email</span></button>
+          <a class="btn ghost" href="tel:+917976582567" data-magnetic><span>+91 79765 82567</span></a>
+          <a class="btn ghost hidden" id="linkedinLink" href="#" target="_blank" rel="noopener" data-magnetic><span>LinkedIn ↗</span></a>
+          <a class="btn ghost hidden" id="githubLink" href="#" target="_blank" rel="noopener" data-magnetic><span>GitHub ↗</span></a>
+        </div>
+      </div>
+      <footer class="footer">
+        <span>© <span id="year"></span> Ayush Bairwa · Designed &amp; coded by hand</span>
+        <button class="link" id="topBtn">Back to top ↑</button>
+      </footer>
+    </section>
+  </main>
+
+  <!-- COMMAND PALETTE -->
+  <div class="overlay" id="palette" aria-hidden="true">
+    <div class="palette-box">
+      <input id="paletteInput" placeholder="Type a command or search…" autocomplete="off" />
+      <ul id="paletteList"></ul>
+      <div class="palette-foot"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
+    </div>
+  </div>
+
+  <!-- TERMINAL -->
+  <div class="terminal" id="terminal" aria-hidden="true">
+    <div class="term-bar"><i class="r"></i><i class="y"></i><i class="g"></i><span>ayush@portfolio: ~</span><button id="termClose" aria-label="Close terminal">✕</button></div>
+    <div class="term-body" id="termBody"></div>
+    <div class="term-input"><span>$</span><input id="termInput" autocomplete="off" spellcheck="false" /></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
